@@ -1,0 +1,12 @@
+{
+    "metrics": {
+        "total_transactions": 100,
+        "total_spend": 264143,
+        "random_total_cashback": 5728.692,
+        "greedy_total_cashback": 6277.915999999999,
+        "improvement": 549.2239999999993,
+        "improvement_percentage": 9.587249585071064,
+        "random_execution_time_us": 409.09997187554836,
+        "greedy_execution_time_us": 283.9999506250024
+    }
+}

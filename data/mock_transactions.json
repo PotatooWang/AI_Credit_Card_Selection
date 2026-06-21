@@ -1,0 +1,602 @@
+[
+    {
+        "id": 1,
+        "category": "uniform_store_icash",
+        "amount": 613,
+        "description": "7-ELEVEN-信義店"
+    },
+    {
+        "id": 2,
+        "category": "domestic_general",
+        "amount": 519,
+        "description": "台電電費"
+    },
+    {
+        "id": 3,
+        "category": "uniform_store_icash",
+        "amount": 228,
+        "description": "統一時代百貨"
+    },
+    {
+        "id": 4,
+        "category": "overseas_general",
+        "amount": 988,
+        "description": "Amazon JP"
+    },
+    {
+        "id": 5,
+        "category": "domestic_general",
+        "amount": 2169,
+        "description": "台灣大哥大電信費"
+    },
+    {
+        "id": 6,
+        "category": "uniform_store_icash",
+        "amount": 457,
+        "description": "統一時代百貨"
+    },
+    {
+        "id": 7,
+        "category": "uniform_store_icash",
+        "amount": 1166,
+        "description": "Mister Donut"
+    },
+    {
+        "id": 8,
+        "category": "overseas_general",
+        "amount": 10154,
+        "description": "Klook 國外行程"
+    },
+    {
+        "id": 9,
+        "category": "domestic_general",
+        "amount": 753,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 10,
+        "category": "uniform_store_icash",
+        "amount": 619,
+        "description": "康是美-藥妝"
+    },
+    {
+        "id": 11,
+        "category": "domestic_general",
+        "amount": 518,
+        "description": "蝦皮購物-個人賣家"
+    },
+    {
+        "id": 12,
+        "category": "domestic_general",
+        "amount": 1570,
+        "description": "台灣中油"
+    },
+    {
+        "id": 13,
+        "category": "linepay_payment",
+        "amount": 2266,
+        "description": "Line Pay - momo購物網"
+    },
+    {
+        "id": 14,
+        "category": "linepay_payment",
+        "amount": 3863,
+        "description": "Line Pay - 台灣高鐵"
+    },
+    {
+        "id": 15,
+        "category": "overseas_general",
+        "amount": 1791,
+        "description": "淘寶網購"
+    },
+    {
+        "id": 16,
+        "category": "overseas_general",
+        "amount": 9959,
+        "description": "日旅飯店住宿"
+    },
+    {
+        "id": 17,
+        "category": "domestic_general",
+        "amount": 287,
+        "description": "台灣中油"
+    },
+    {
+        "id": 18,
+        "category": "uniform_store_icash",
+        "amount": 213,
+        "description": "康是美-藥妝"
+    },
+    {
+        "id": 19,
+        "category": "linepay_payment",
+        "amount": 3213,
+        "description": "Line Pay - 50嵐"
+    },
+    {
+        "id": 20,
+        "category": "domestic_general",
+        "amount": 766,
+        "description": "蝦皮購物-個人賣家"
+    },
+    {
+        "id": 21,
+        "category": "domestic_general",
+        "amount": 2845,
+        "description": "台灣大哥大電信費"
+    },
+    {
+        "id": 22,
+        "category": "domestic_general",
+        "amount": 2595,
+        "description": "台灣中油"
+    },
+    {
+        "id": 23,
+        "category": "uniform_store_icash",
+        "amount": 551,
+        "description": "統一時代百貨"
+    },
+    {
+        "id": 24,
+        "category": "domestic_general",
+        "amount": 1205,
+        "description": "屈臣氏"
+    },
+    {
+        "id": 25,
+        "category": "linepay_payment",
+        "amount": 4662,
+        "description": "Line Pay - 台灣高鐵"
+    },
+    {
+        "id": 26,
+        "category": "domestic_general",
+        "amount": 329,
+        "description": "蝦皮購物-個人賣家"
+    },
+    {
+        "id": 27,
+        "category": "domestic_general",
+        "amount": 1392,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 28,
+        "category": "overseas_general",
+        "amount": 3956,
+        "description": "App Store 訂閱"
+    },
+    {
+        "id": 29,
+        "category": "linepay_payment",
+        "amount": 2677,
+        "description": "Line Pay - momo購物網"
+    },
+    {
+        "id": 30,
+        "category": "domestic_general",
+        "amount": 1720,
+        "description": "大潤發"
+    },
+    {
+        "id": 31,
+        "category": "linepay_payment",
+        "amount": 3858,
+        "description": "Line Pay - 台灣高鐵"
+    },
+    {
+        "id": 32,
+        "category": "domestic_general",
+        "amount": 1110,
+        "description": "台電電費"
+    },
+    {
+        "id": 33,
+        "category": "uniform_store_icash",
+        "amount": 588,
+        "description": "統一時代百貨"
+    },
+    {
+        "id": 34,
+        "category": "uniform_store_icash",
+        "amount": 1245,
+        "description": "速邁樂加油站-民生站"
+    },
+    {
+        "id": 35,
+        "category": "domestic_general",
+        "amount": 666,
+        "description": "台灣大哥大電信費"
+    },
+    {
+        "id": 36,
+        "category": "overseas_general",
+        "amount": 12882,
+        "description": "App Store 訂閱"
+    },
+    {
+        "id": 37,
+        "category": "domestic_general",
+        "amount": 726,
+        "description": "台灣中油"
+    },
+    {
+        "id": 38,
+        "category": "uniform_store_icash",
+        "amount": 914,
+        "description": "Mister Donut"
+    },
+    {
+        "id": 39,
+        "category": "overseas_general",
+        "amount": 6752,
+        "description": "淘寶網購"
+    },
+    {
+        "id": 40,
+        "category": "overseas_general",
+        "amount": 9169,
+        "description": "Klook 國外行程"
+    },
+    {
+        "id": 41,
+        "category": "domestic_general",
+        "amount": 2886,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 42,
+        "category": "uniform_store_icash",
+        "amount": 1149,
+        "description": "Mister Donut"
+    },
+    {
+        "id": 43,
+        "category": "uniform_store_icash",
+        "amount": 746,
+        "description": "Mister Donut"
+    },
+    {
+        "id": 44,
+        "category": "domestic_general",
+        "amount": 747,
+        "description": "屈臣氏"
+    },
+    {
+        "id": 45,
+        "category": "overseas_general",
+        "amount": 8701,
+        "description": "日本松本清藥妝"
+    },
+    {
+        "id": 46,
+        "category": "uniform_store_icash",
+        "amount": 267,
+        "description": "統一時代百貨"
+    },
+    {
+        "id": 47,
+        "category": "linepay_payment",
+        "amount": 4258,
+        "description": "Line Pay - 誠品書店"
+    },
+    {
+        "id": 48,
+        "category": "uniform_store_icash",
+        "amount": 815,
+        "description": "星巴克-台北門市"
+    },
+    {
+        "id": 49,
+        "category": "uniform_store_icash",
+        "amount": 1136,
+        "description": "統一時代百貨"
+    },
+    {
+        "id": 50,
+        "category": "linepay_payment",
+        "amount": 2755,
+        "description": "Line Pay - momo購物網"
+    },
+    {
+        "id": 51,
+        "category": "overseas_general",
+        "amount": 6447,
+        "description": "App Store 訂閱"
+    },
+    {
+        "id": 52,
+        "category": "linepay_payment",
+        "amount": 2061,
+        "description": "Line Pay - 誠品書店"
+    },
+    {
+        "id": 53,
+        "category": "domestic_general",
+        "amount": 450,
+        "description": "台灣中油"
+    },
+    {
+        "id": 54,
+        "category": "uniform_store_icash",
+        "amount": 1140,
+        "description": "7-ELEVEN-信義店"
+    },
+    {
+        "id": 55,
+        "category": "uniform_store_icash",
+        "amount": 1401,
+        "description": "星巴克-台北門市"
+    },
+    {
+        "id": 56,
+        "category": "overseas_general",
+        "amount": 4842,
+        "description": "Google Play 商店"
+    },
+    {
+        "id": 57,
+        "category": "overseas_general",
+        "amount": 3970,
+        "description": "淘寶網購"
+    },
+    {
+        "id": 58,
+        "category": "linepay_payment",
+        "amount": 1747,
+        "description": "Line Pay - 台灣高鐵"
+    },
+    {
+        "id": 59,
+        "category": "uniform_store_icash",
+        "amount": 1425,
+        "description": "速邁樂加油站-民生站"
+    },
+    {
+        "id": 60,
+        "category": "uniform_store_icash",
+        "amount": 1109,
+        "description": "速邁樂加油站-民生站"
+    },
+    {
+        "id": 61,
+        "category": "overseas_general",
+        "amount": 4181,
+        "description": "Netflix 月費"
+    },
+    {
+        "id": 62,
+        "category": "domestic_general",
+        "amount": 2509,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 63,
+        "category": "overseas_general",
+        "amount": 617,
+        "description": "Netflix 月費"
+    },
+    {
+        "id": 64,
+        "category": "domestic_general",
+        "amount": 1037,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 65,
+        "category": "domestic_general",
+        "amount": 1453,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 66,
+        "category": "domestic_general",
+        "amount": 1240,
+        "description": "台灣大哥大電信費"
+    },
+    {
+        "id": 67,
+        "category": "uniform_store_icash",
+        "amount": 1154,
+        "description": "星巴克-台北門市"
+    },
+    {
+        "id": 68,
+        "category": "domestic_general",
+        "amount": 1095,
+        "description": "大潤發"
+    },
+    {
+        "id": 69,
+        "category": "uniform_store_icash",
+        "amount": 439,
+        "description": "速邁樂加油站-民生站"
+    },
+    {
+        "id": 70,
+        "category": "domestic_general",
+        "amount": 1551,
+        "description": "屈臣氏"
+    },
+    {
+        "id": 71,
+        "category": "overseas_general",
+        "amount": 14653,
+        "description": "Klook 國外行程"
+    },
+    {
+        "id": 72,
+        "category": "uniform_store_icash",
+        "amount": 1388,
+        "description": "Mister Donut"
+    },
+    {
+        "id": 73,
+        "category": "linepay_payment",
+        "amount": 596,
+        "description": "Line Pay - 50嵐"
+    },
+    {
+        "id": 74,
+        "category": "overseas_general",
+        "amount": 13616,
+        "description": "日旅飯店住宿"
+    },
+    {
+        "id": 75,
+        "category": "linepay_payment",
+        "amount": 1669,
+        "description": "Line Pay - 瓦城餐廳"
+    },
+    {
+        "id": 76,
+        "category": "domestic_general",
+        "amount": 674,
+        "description": "大潤發"
+    },
+    {
+        "id": 77,
+        "category": "overseas_general",
+        "amount": 8079,
+        "description": "日本松本清藥妝"
+    },
+    {
+        "id": 78,
+        "category": "domestic_general",
+        "amount": 1915,
+        "description": "台灣中油"
+    },
+    {
+        "id": 79,
+        "category": "linepay_payment",
+        "amount": 902,
+        "description": "Line Pay - momo購物網"
+    },
+    {
+        "id": 80,
+        "category": "domestic_general",
+        "amount": 482,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 81,
+        "category": "linepay_payment",
+        "amount": 1462,
+        "description": "Line Pay - 瓦城餐廳"
+    },
+    {
+        "id": 82,
+        "category": "overseas_general",
+        "amount": 4002,
+        "description": "Klook 國外行程"
+    },
+    {
+        "id": 83,
+        "category": "linepay_payment",
+        "amount": 1448,
+        "description": "Line Pay - 50嵐"
+    },
+    {
+        "id": 84,
+        "category": "domestic_general",
+        "amount": 1186,
+        "description": "屈臣氏"
+    },
+    {
+        "id": 85,
+        "category": "linepay_payment",
+        "amount": 2436,
+        "description": "Line Pay - 博客來"
+    },
+    {
+        "id": 86,
+        "category": "overseas_general",
+        "amount": 3036,
+        "description": "Klook 國外行程"
+    },
+    {
+        "id": 87,
+        "category": "domestic_general",
+        "amount": 339,
+        "description": "台灣大哥大電信費"
+    },
+    {
+        "id": 88,
+        "category": "overseas_general",
+        "amount": 12754,
+        "description": "Amazon JP"
+    },
+    {
+        "id": 89,
+        "category": "domestic_general",
+        "amount": 2492,
+        "description": "全聯福利中心"
+    },
+    {
+        "id": 90,
+        "category": "overseas_general",
+        "amount": 1431,
+        "description": "Google Play 商店"
+    },
+    {
+        "id": 91,
+        "category": "linepay_payment",
+        "amount": 1622,
+        "description": "Line Pay - 50嵐"
+    },
+    {
+        "id": 92,
+        "category": "domestic_general",
+        "amount": 2865,
+        "description": "台灣中油"
+    },
+    {
+        "id": 93,
+        "category": "linepay_payment",
+        "amount": 1082,
+        "description": "Line Pay - 博客來"
+    },
+    {
+        "id": 94,
+        "category": "linepay_payment",
+        "amount": 2116,
+        "description": "Line Pay - momo購物網"
+    },
+    {
+        "id": 95,
+        "category": "overseas_general",
+        "amount": 10647,
+        "description": "Amazon JP"
+    },
+    {
+        "id": 96,
+        "category": "domestic_general",
+        "amount": 1168,
+        "description": "蝦皮購物-個人賣家"
+    },
+    {
+        "id": 97,
+        "category": "domestic_general",
+        "amount": 1077,
+        "description": "蝦皮購物-個人賣家"
+    },
+    {
+        "id": 98,
+        "category": "domestic_general",
+        "amount": 2851,
+        "description": "台電電費"
+    },
+    {
+        "id": 99,
+        "category": "uniform_store_icash",
+        "amount": 697,
+        "description": "速邁樂加油站-民生站"
+    },
+    {
+        "id": 100,
+        "category": "linepay_payment",
+        "amount": 176,
+        "description": "Line Pay - 50嵐"
+    }
+]
